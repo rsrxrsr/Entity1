@@ -5,7 +5,7 @@ sleep 20
 
 echo "* * Spring BOOT * *"
 
-cd entity3
+cd Entity1
 mvn spring-boot:run > ../mvn.log
 
 echo "* * End post-start **"
