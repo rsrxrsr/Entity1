@@ -13,6 +13,8 @@ import org.springframework.web.bind.annotation.CrossOrigin;
 import com.rsr.entity.model.Usuario;
 
 @CrossOrigin(origins = "*")
+@RepositoryRestResource(path = "usuarios")
+
 public interface IUsuario extends JpaRepository<Usuario, Long> {
 	
 	//http://localhost:8080/entity/restapi/usuarios/search/findByUsuario?usuario=Luis
@@ -42,6 +44,19 @@ public interface IUsuario extends JpaRepository<Usuario, Long> {
 	/*
 	 * POST:
 	 *   http://localhost:8080/entity/restapi/usuario
+
+	 * @RepositoryRestResource(path = "usuarios")
+	 * 
+	 * public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
+
+     * Se expone automáticamente en: /usuarios/search/findByEmail?email=...
+   	 * List<Usuario> findByEmail(@Param("email") String email);
+
+   	 // Personalizar la ruta del método de búsqueda:
+   	
+	 @RestResource(path = "por-nombre", rel = "por-nombre")
+
+	 // Json n
 	{
 	"id": "nulo o id para create o modify"
     "usuario": "Create",

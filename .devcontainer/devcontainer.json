@@ -20,6 +20,17 @@
   },
 */
   "forwardPorts": [ 8080, 5432 ],
+  "portsAttributes": {
+    "8080": {
+      "label": "API Rest",
+      "visibility": "public"
+    },
+    "5432": {
+      "label": "Sql",
+      "visibility": "public"
+    }
+  },
+
   "postCreateCommand": "bash .devcontainer/post-create.sh",
   "postStartCommand": "bash .devcontainer/post-start.sh"
 
